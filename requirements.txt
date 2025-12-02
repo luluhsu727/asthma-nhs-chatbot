@@ -1,0 +1,7 @@
+streamlit
+openai
+streamlit-js-eval
+langchain
+langchain-openai
+langchain-chroma
+chromadb
